@@ -109,21 +109,51 @@ export interface ResumeSnapshot {
   certificates: Certificate[]
 }
 
-// Supabase DB helper type
-export type Tables<T extends keyof Database['public']['Tables']> =
-  Database['public']['Tables'][T]['Row']
+export type Json = string | number | boolean | null | { [key: string]: Json } | Json[]
 
 export interface Database {
   public: {
     Tables: {
-      profiles: { Row: Profile; Insert: Partial<Profile>; Update: Partial<Profile> }
-      skills: { Row: Skill; Insert: Partial<Skill>; Update: Partial<Skill> }
-      projects: { Row: Project; Insert: Partial<Project>; Update: Partial<Project> }
-      certificates: { Row: Certificate; Insert: Partial<Certificate>; Update: Partial<Certificate> }
-      achievements: { Row: Achievement; Insert: Partial<Achievement>; Update: Partial<Achievement> }
-      education: { Row: Education; Insert: Partial<Education>; Update: Partial<Education> }
-      experience: { Row: Experience; Insert: Partial<Experience>; Update: Partial<Experience> }
-      resume_data: { Row: ResumeData; Insert: Partial<ResumeData>; Update: Partial<ResumeData> }
+      profiles: {
+        Row: Profile
+        Insert: Partial<Profile> & { id: string; email: string; username: string }
+        Update: Partial<Profile>
+      }
+      skills: {
+        Row: Skill
+        Insert: Omit<Skill, 'id' | 'created_at'> & { id?: string; created_at?: string }
+        Update: Partial<Skill>
+      }
+      projects: {
+        Row: Project
+        Insert: Omit<Project, 'id' | 'created_at' | 'is_approved'> & { id?: string; created_at?: string; is_approved?: boolean }
+        Update: Partial<Project>
+      }
+      certificates: {
+        Row: Certificate
+        Insert: Omit<Certificate, 'id' | 'created_at' | 'is_approved'> & { id?: string; created_at?: string; is_approved?: boolean }
+        Update: Partial<Certificate>
+      }
+      achievements: {
+        Row: Achievement
+        Insert: Omit<Achievement, 'id' | 'created_at' | 'is_approved'> & { id?: string; created_at?: string; is_approved?: boolean }
+        Update: Partial<Achievement>
+      }
+      education: {
+        Row: Education
+        Insert: Omit<Education, 'id'> & { id?: string }
+        Update: Partial<Education>
+      }
+      experience: {
+        Row: Experience
+        Insert: Omit<Experience, 'id'> & { id?: string }
+        Update: Partial<Experience>
+      }
+      resume_data: {
+        Row: ResumeData
+        Insert: Omit<ResumeData, 'id'> & { id?: string }
+        Update: Partial<ResumeData>
+      }
     }
   }
 }

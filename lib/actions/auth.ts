@@ -16,24 +16,18 @@ export async function signUp(formData: FormData) {
   const { error } = await supabase.auth.signUp({
     email,
     password,
-    options: {
-      data: { username, full_name, role },
-    },
+    options: { data: { username, full_name, role } },
   })
 
   if (error) return { error: error.message }
 
-  // Update profile with full_name after trigger creates the row
   const { data: { user } } = await supabase.auth.getUser()
   if (user) {
-    await supabase
-      .from('profiles')
-      .update({ full_name })
-      .eq('id', user.id)
+    await supabase.from('profiles').update({ full_name }).eq('id', user.id)
   }
 
   revalidatePath('/', 'layout')
-  redirect(role === 'admin' ? '/admin' : '/dashboard')
+  redirect('/dashboard')
 }
 
 export async function signIn(formData: FormData) {
@@ -42,18 +36,15 @@ export async function signIn(formData: FormData) {
   const email = formData.get('email') as string
   const password = formData.get('password') as string
 
-  const { error } = await supabase.auth.signInWithPassword({ email, password })
+  const { data, error } = await supabase.auth.signInWithPassword({ email, password })
 
   if (error) return { error: error.message }
-
-  // Fetch role to redirect correctly
-  const { data: { user } } = await supabase.auth.getUser()
-  if (!user) return { error: 'Authentication failed' }
+  if (!data.user) return { error: 'Authentication failed' }
 
   const { data: profile } = await supabase
     .from('profiles')
     .select('role')
-    .eq('id', user.id)
+    .eq('id', data.user.id)
     .single()
 
   revalidatePath('/', 'layout')
