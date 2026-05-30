@@ -1,42 +1,9 @@
 {
   "node": {
-    "00a0df4111946839809092560bcd356017eec763fc": {
-      "workers": {
-        "app/(student)/dashboard/projects/page": {
-          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cprojects.ts%22%2C%5B%5B%2200a0df4111946839809092560bcd356017eec763fc%22%2C%22getProjects%22%5D%2C%5B%22407fb47555333fd58ebf5b0eefe1a18e9c40d01e15%22%2C%22deleteProject%22%5D%2C%5B%2240e1705c2100ae61c2429bec53d9e03fd0559d8b14%22%2C%22addProject%22%5D%5D%5D%5D&__client_imported__=true!",
-          "async": false
-        }
-      },
-      "layer": {
-        "app/(student)/dashboard/projects/page": "action-browser"
-      }
-    },
-    "407fb47555333fd58ebf5b0eefe1a18e9c40d01e15": {
-      "workers": {
-        "app/(student)/dashboard/projects/page": {
-          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cprojects.ts%22%2C%5B%5B%2200a0df4111946839809092560bcd356017eec763fc%22%2C%22getProjects%22%5D%2C%5B%22407fb47555333fd58ebf5b0eefe1a18e9c40d01e15%22%2C%22deleteProject%22%5D%2C%5B%2240e1705c2100ae61c2429bec53d9e03fd0559d8b14%22%2C%22addProject%22%5D%5D%5D%5D&__client_imported__=true!",
-          "async": false
-        }
-      },
-      "layer": {
-        "app/(student)/dashboard/projects/page": "action-browser"
-      }
-    },
-    "40e1705c2100ae61c2429bec53d9e03fd0559d8b14": {
-      "workers": {
-        "app/(student)/dashboard/projects/page": {
-          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cprojects.ts%22%2C%5B%5B%2200a0df4111946839809092560bcd356017eec763fc%22%2C%22getProjects%22%5D%2C%5B%22407fb47555333fd58ebf5b0eefe1a18e9c40d01e15%22%2C%22deleteProject%22%5D%2C%5B%2240e1705c2100ae61c2429bec53d9e03fd0559d8b14%22%2C%22addProject%22%5D%5D%5D%5D&__client_imported__=true!",
-          "async": false
-        }
-      },
-      "layer": {
-        "app/(student)/dashboard/projects/page": "action-browser"
-      }
-    },
-    "0037fd2b222a6c6fa6cc5abc7e317ebbc61cc77074": {
+    "00aebddfbf92094183177fcf394c56b2855753e5a0": {
       "workers": {
         "app/(student)/dashboard/resume/page": {
-          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cresume.ts%22%2C%5B%5B%220037fd2b222a6c6fa6cc5abc7e317ebbc61cc77074%22%2C%22getResumeData%22%5D%2C%5B%22404114cd32611de840d6ae8008890fd5a8710d44c6%22%2C%22saveResumeSnapshot%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Ceducation.ts%22%2C%5B%5B%2200564ff390d73b646f560a0c70448563f670476d20%22%2C%22getEducation%22%5D%2C%5B%224082ee49ac852b38f407fac86f4dceb792a8315b53%22%2C%22addEducation%22%5D%2C%5B%2240ed99ad777001b7b7e80a9f4bcf041f7961dfe03f%22%2C%22deleteEducation%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cexperience.ts%22%2C%5B%5B%22001254bdc872bdd128f1e2633afed87ea1560390a8%22%2C%22getExperience%22%5D%2C%5B%22407c64949ff1443ba307a10c69e8a66d6d1cac5dec%22%2C%22deleteExperience%22%5D%2C%5B%2240b1f81cefc0d5523a51464682cc0e876949cda6c3%22%2C%22addExperience%22%5D%5D%5D%5D&__client_imported__=true!",
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cresume.ts%22%2C%5B%5B%2200aebddfbf92094183177fcf394c56b2855753e5a0%22%2C%22getResumeData%22%5D%2C%5B%2240750bf3a96a13de3521a44feb46d57a627bfeb598%22%2C%22saveResumeSnapshot%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Ceducation.ts%22%2C%5B%5B%220004897d7c3a1751208bf680222501c855f12d6df5%22%2C%22getEducation%22%5D%2C%5B%2240d628fe09d1029b29f89e7d3801c195ffd1aadcdd%22%2C%22addEducation%22%5D%2C%5B%2240f3f6780c26345c402166212fe157a73c2419a218%22%2C%22deleteEducation%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cexperience.ts%22%2C%5B%5B%22004ce09405a80eb9af46d82fa6a4be94d06bcdf70e%22%2C%22getExperience%22%5D%2C%5B%22409de34250a7ec3b7d804b533b381752fa7846016a%22%2C%22deleteExperience%22%5D%2C%5B%2240b77727eb3b94441ebc27d3ab114b89f89cb29641%22%2C%22addExperience%22%5D%5D%5D%5D&__client_imported__=true!",
           "async": false
         }
       },
@@ -44,10 +11,10 @@
         "app/(student)/dashboard/resume/page": "action-browser"
       }
     },
-    "404114cd32611de840d6ae8008890fd5a8710d44c6": {
+    "40750bf3a96a13de3521a44feb46d57a627bfeb598": {
       "workers": {
         "app/(student)/dashboard/resume/page": {
-          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cresume.ts%22%2C%5B%5B%220037fd2b222a6c6fa6cc5abc7e317ebbc61cc77074%22%2C%22getResumeData%22%5D%2C%5B%22404114cd32611de840d6ae8008890fd5a8710d44c6%22%2C%22saveResumeSnapshot%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Ceducation.ts%22%2C%5B%5B%2200564ff390d73b646f560a0c70448563f670476d20%22%2C%22getEducation%22%5D%2C%5B%224082ee49ac852b38f407fac86f4dceb792a8315b53%22%2C%22addEducation%22%5D%2C%5B%2240ed99ad777001b7b7e80a9f4bcf041f7961dfe03f%22%2C%22deleteEducation%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cexperience.ts%22%2C%5B%5B%22001254bdc872bdd128f1e2633afed87ea1560390a8%22%2C%22getExperience%22%5D%2C%5B%22407c64949ff1443ba307a10c69e8a66d6d1cac5dec%22%2C%22deleteExperience%22%5D%2C%5B%2240b1f81cefc0d5523a51464682cc0e876949cda6c3%22%2C%22addExperience%22%5D%5D%5D%5D&__client_imported__=true!",
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cresume.ts%22%2C%5B%5B%2200aebddfbf92094183177fcf394c56b2855753e5a0%22%2C%22getResumeData%22%5D%2C%5B%2240750bf3a96a13de3521a44feb46d57a627bfeb598%22%2C%22saveResumeSnapshot%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Ceducation.ts%22%2C%5B%5B%220004897d7c3a1751208bf680222501c855f12d6df5%22%2C%22getEducation%22%5D%2C%5B%2240d628fe09d1029b29f89e7d3801c195ffd1aadcdd%22%2C%22addEducation%22%5D%2C%5B%2240f3f6780c26345c402166212fe157a73c2419a218%22%2C%22deleteEducation%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cexperience.ts%22%2C%5B%5B%22004ce09405a80eb9af46d82fa6a4be94d06bcdf70e%22%2C%22getExperience%22%5D%2C%5B%22409de34250a7ec3b7d804b533b381752fa7846016a%22%2C%22deleteExperience%22%5D%2C%5B%2240b77727eb3b94441ebc27d3ab114b89f89cb29641%22%2C%22addExperience%22%5D%5D%5D%5D&__client_imported__=true!",
           "async": false
         }
       },
@@ -55,10 +22,10 @@
         "app/(student)/dashboard/resume/page": "action-browser"
       }
     },
-    "00564ff390d73b646f560a0c70448563f670476d20": {
+    "0004897d7c3a1751208bf680222501c855f12d6df5": {
       "workers": {
         "app/(student)/dashboard/resume/page": {
-          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cresume.ts%22%2C%5B%5B%220037fd2b222a6c6fa6cc5abc7e317ebbc61cc77074%22%2C%22getResumeData%22%5D%2C%5B%22404114cd32611de840d6ae8008890fd5a8710d44c6%22%2C%22saveResumeSnapshot%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Ceducation.ts%22%2C%5B%5B%2200564ff390d73b646f560a0c70448563f670476d20%22%2C%22getEducation%22%5D%2C%5B%224082ee49ac852b38f407fac86f4dceb792a8315b53%22%2C%22addEducation%22%5D%2C%5B%2240ed99ad777001b7b7e80a9f4bcf041f7961dfe03f%22%2C%22deleteEducation%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cexperience.ts%22%2C%5B%5B%22001254bdc872bdd128f1e2633afed87ea1560390a8%22%2C%22getExperience%22%5D%2C%5B%22407c64949ff1443ba307a10c69e8a66d6d1cac5dec%22%2C%22deleteExperience%22%5D%2C%5B%2240b1f81cefc0d5523a51464682cc0e876949cda6c3%22%2C%22addExperience%22%5D%5D%5D%5D&__client_imported__=true!",
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cresume.ts%22%2C%5B%5B%2200aebddfbf92094183177fcf394c56b2855753e5a0%22%2C%22getResumeData%22%5D%2C%5B%2240750bf3a96a13de3521a44feb46d57a627bfeb598%22%2C%22saveResumeSnapshot%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Ceducation.ts%22%2C%5B%5B%220004897d7c3a1751208bf680222501c855f12d6df5%22%2C%22getEducation%22%5D%2C%5B%2240d628fe09d1029b29f89e7d3801c195ffd1aadcdd%22%2C%22addEducation%22%5D%2C%5B%2240f3f6780c26345c402166212fe157a73c2419a218%22%2C%22deleteEducation%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cexperience.ts%22%2C%5B%5B%22004ce09405a80eb9af46d82fa6a4be94d06bcdf70e%22%2C%22getExperience%22%5D%2C%5B%22409de34250a7ec3b7d804b533b381752fa7846016a%22%2C%22deleteExperience%22%5D%2C%5B%2240b77727eb3b94441ebc27d3ab114b89f89cb29641%22%2C%22addExperience%22%5D%5D%5D%5D&__client_imported__=true!",
           "async": false
         }
       },
@@ -66,10 +33,10 @@
         "app/(student)/dashboard/resume/page": "action-browser"
       }
     },
-    "4082ee49ac852b38f407fac86f4dceb792a8315b53": {
+    "40d628fe09d1029b29f89e7d3801c195ffd1aadcdd": {
       "workers": {
         "app/(student)/dashboard/resume/page": {
-          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cresume.ts%22%2C%5B%5B%220037fd2b222a6c6fa6cc5abc7e317ebbc61cc77074%22%2C%22getResumeData%22%5D%2C%5B%22404114cd32611de840d6ae8008890fd5a8710d44c6%22%2C%22saveResumeSnapshot%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Ceducation.ts%22%2C%5B%5B%2200564ff390d73b646f560a0c70448563f670476d20%22%2C%22getEducation%22%5D%2C%5B%224082ee49ac852b38f407fac86f4dceb792a8315b53%22%2C%22addEducation%22%5D%2C%5B%2240ed99ad777001b7b7e80a9f4bcf041f7961dfe03f%22%2C%22deleteEducation%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cexperience.ts%22%2C%5B%5B%22001254bdc872bdd128f1e2633afed87ea1560390a8%22%2C%22getExperience%22%5D%2C%5B%22407c64949ff1443ba307a10c69e8a66d6d1cac5dec%22%2C%22deleteExperience%22%5D%2C%5B%2240b1f81cefc0d5523a51464682cc0e876949cda6c3%22%2C%22addExperience%22%5D%5D%5D%5D&__client_imported__=true!",
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cresume.ts%22%2C%5B%5B%2200aebddfbf92094183177fcf394c56b2855753e5a0%22%2C%22getResumeData%22%5D%2C%5B%2240750bf3a96a13de3521a44feb46d57a627bfeb598%22%2C%22saveResumeSnapshot%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Ceducation.ts%22%2C%5B%5B%220004897d7c3a1751208bf680222501c855f12d6df5%22%2C%22getEducation%22%5D%2C%5B%2240d628fe09d1029b29f89e7d3801c195ffd1aadcdd%22%2C%22addEducation%22%5D%2C%5B%2240f3f6780c26345c402166212fe157a73c2419a218%22%2C%22deleteEducation%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cexperience.ts%22%2C%5B%5B%22004ce09405a80eb9af46d82fa6a4be94d06bcdf70e%22%2C%22getExperience%22%5D%2C%5B%22409de34250a7ec3b7d804b533b381752fa7846016a%22%2C%22deleteExperience%22%5D%2C%5B%2240b77727eb3b94441ebc27d3ab114b89f89cb29641%22%2C%22addExperience%22%5D%5D%5D%5D&__client_imported__=true!",
           "async": false
         }
       },
@@ -77,10 +44,10 @@
         "app/(student)/dashboard/resume/page": "action-browser"
       }
     },
-    "40ed99ad777001b7b7e80a9f4bcf041f7961dfe03f": {
+    "40f3f6780c26345c402166212fe157a73c2419a218": {
       "workers": {
         "app/(student)/dashboard/resume/page": {
-          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cresume.ts%22%2C%5B%5B%220037fd2b222a6c6fa6cc5abc7e317ebbc61cc77074%22%2C%22getResumeData%22%5D%2C%5B%22404114cd32611de840d6ae8008890fd5a8710d44c6%22%2C%22saveResumeSnapshot%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Ceducation.ts%22%2C%5B%5B%2200564ff390d73b646f560a0c70448563f670476d20%22%2C%22getEducation%22%5D%2C%5B%224082ee49ac852b38f407fac86f4dceb792a8315b53%22%2C%22addEducation%22%5D%2C%5B%2240ed99ad777001b7b7e80a9f4bcf041f7961dfe03f%22%2C%22deleteEducation%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cexperience.ts%22%2C%5B%5B%22001254bdc872bdd128f1e2633afed87ea1560390a8%22%2C%22getExperience%22%5D%2C%5B%22407c64949ff1443ba307a10c69e8a66d6d1cac5dec%22%2C%22deleteExperience%22%5D%2C%5B%2240b1f81cefc0d5523a51464682cc0e876949cda6c3%22%2C%22addExperience%22%5D%5D%5D%5D&__client_imported__=true!",
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cresume.ts%22%2C%5B%5B%2200aebddfbf92094183177fcf394c56b2855753e5a0%22%2C%22getResumeData%22%5D%2C%5B%2240750bf3a96a13de3521a44feb46d57a627bfeb598%22%2C%22saveResumeSnapshot%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Ceducation.ts%22%2C%5B%5B%220004897d7c3a1751208bf680222501c855f12d6df5%22%2C%22getEducation%22%5D%2C%5B%2240d628fe09d1029b29f89e7d3801c195ffd1aadcdd%22%2C%22addEducation%22%5D%2C%5B%2240f3f6780c26345c402166212fe157a73c2419a218%22%2C%22deleteEducation%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cexperience.ts%22%2C%5B%5B%22004ce09405a80eb9af46d82fa6a4be94d06bcdf70e%22%2C%22getExperience%22%5D%2C%5B%22409de34250a7ec3b7d804b533b381752fa7846016a%22%2C%22deleteExperience%22%5D%2C%5B%2240b77727eb3b94441ebc27d3ab114b89f89cb29641%22%2C%22addExperience%22%5D%5D%5D%5D&__client_imported__=true!",
           "async": false
         }
       },
@@ -88,10 +55,10 @@
         "app/(student)/dashboard/resume/page": "action-browser"
       }
     },
-    "001254bdc872bdd128f1e2633afed87ea1560390a8": {
+    "004ce09405a80eb9af46d82fa6a4be94d06bcdf70e": {
       "workers": {
         "app/(student)/dashboard/resume/page": {
-          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cresume.ts%22%2C%5B%5B%220037fd2b222a6c6fa6cc5abc7e317ebbc61cc77074%22%2C%22getResumeData%22%5D%2C%5B%22404114cd32611de840d6ae8008890fd5a8710d44c6%22%2C%22saveResumeSnapshot%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Ceducation.ts%22%2C%5B%5B%2200564ff390d73b646f560a0c70448563f670476d20%22%2C%22getEducation%22%5D%2C%5B%224082ee49ac852b38f407fac86f4dceb792a8315b53%22%2C%22addEducation%22%5D%2C%5B%2240ed99ad777001b7b7e80a9f4bcf041f7961dfe03f%22%2C%22deleteEducation%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cexperience.ts%22%2C%5B%5B%22001254bdc872bdd128f1e2633afed87ea1560390a8%22%2C%22getExperience%22%5D%2C%5B%22407c64949ff1443ba307a10c69e8a66d6d1cac5dec%22%2C%22deleteExperience%22%5D%2C%5B%2240b1f81cefc0d5523a51464682cc0e876949cda6c3%22%2C%22addExperience%22%5D%5D%5D%5D&__client_imported__=true!",
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cresume.ts%22%2C%5B%5B%2200aebddfbf92094183177fcf394c56b2855753e5a0%22%2C%22getResumeData%22%5D%2C%5B%2240750bf3a96a13de3521a44feb46d57a627bfeb598%22%2C%22saveResumeSnapshot%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Ceducation.ts%22%2C%5B%5B%220004897d7c3a1751208bf680222501c855f12d6df5%22%2C%22getEducation%22%5D%2C%5B%2240d628fe09d1029b29f89e7d3801c195ffd1aadcdd%22%2C%22addEducation%22%5D%2C%5B%2240f3f6780c26345c402166212fe157a73c2419a218%22%2C%22deleteEducation%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cexperience.ts%22%2C%5B%5B%22004ce09405a80eb9af46d82fa6a4be94d06bcdf70e%22%2C%22getExperience%22%5D%2C%5B%22409de34250a7ec3b7d804b533b381752fa7846016a%22%2C%22deleteExperience%22%5D%2C%5B%2240b77727eb3b94441ebc27d3ab114b89f89cb29641%22%2C%22addExperience%22%5D%5D%5D%5D&__client_imported__=true!",
           "async": false
         }
       },
@@ -99,10 +66,10 @@
         "app/(student)/dashboard/resume/page": "action-browser"
       }
     },
-    "407c64949ff1443ba307a10c69e8a66d6d1cac5dec": {
+    "409de34250a7ec3b7d804b533b381752fa7846016a": {
       "workers": {
         "app/(student)/dashboard/resume/page": {
-          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cresume.ts%22%2C%5B%5B%220037fd2b222a6c6fa6cc5abc7e317ebbc61cc77074%22%2C%22getResumeData%22%5D%2C%5B%22404114cd32611de840d6ae8008890fd5a8710d44c6%22%2C%22saveResumeSnapshot%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Ceducation.ts%22%2C%5B%5B%2200564ff390d73b646f560a0c70448563f670476d20%22%2C%22getEducation%22%5D%2C%5B%224082ee49ac852b38f407fac86f4dceb792a8315b53%22%2C%22addEducation%22%5D%2C%5B%2240ed99ad777001b7b7e80a9f4bcf041f7961dfe03f%22%2C%22deleteEducation%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cexperience.ts%22%2C%5B%5B%22001254bdc872bdd128f1e2633afed87ea1560390a8%22%2C%22getExperience%22%5D%2C%5B%22407c64949ff1443ba307a10c69e8a66d6d1cac5dec%22%2C%22deleteExperience%22%5D%2C%5B%2240b1f81cefc0d5523a51464682cc0e876949cda6c3%22%2C%22addExperience%22%5D%5D%5D%5D&__client_imported__=true!",
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cresume.ts%22%2C%5B%5B%2200aebddfbf92094183177fcf394c56b2855753e5a0%22%2C%22getResumeData%22%5D%2C%5B%2240750bf3a96a13de3521a44feb46d57a627bfeb598%22%2C%22saveResumeSnapshot%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Ceducation.ts%22%2C%5B%5B%220004897d7c3a1751208bf680222501c855f12d6df5%22%2C%22getEducation%22%5D%2C%5B%2240d628fe09d1029b29f89e7d3801c195ffd1aadcdd%22%2C%22addEducation%22%5D%2C%5B%2240f3f6780c26345c402166212fe157a73c2419a218%22%2C%22deleteEducation%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cexperience.ts%22%2C%5B%5B%22004ce09405a80eb9af46d82fa6a4be94d06bcdf70e%22%2C%22getExperience%22%5D%2C%5B%22409de34250a7ec3b7d804b533b381752fa7846016a%22%2C%22deleteExperience%22%5D%2C%5B%2240b77727eb3b94441ebc27d3ab114b89f89cb29641%22%2C%22addExperience%22%5D%5D%5D%5D&__client_imported__=true!",
           "async": false
         }
       },
@@ -110,84 +77,18 @@
         "app/(student)/dashboard/resume/page": "action-browser"
       }
     },
-    "40b1f81cefc0d5523a51464682cc0e876949cda6c3": {
+    "40b77727eb3b94441ebc27d3ab114b89f89cb29641": {
       "workers": {
         "app/(student)/dashboard/resume/page": {
-          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cresume.ts%22%2C%5B%5B%220037fd2b222a6c6fa6cc5abc7e317ebbc61cc77074%22%2C%22getResumeData%22%5D%2C%5B%22404114cd32611de840d6ae8008890fd5a8710d44c6%22%2C%22saveResumeSnapshot%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Ceducation.ts%22%2C%5B%5B%2200564ff390d73b646f560a0c70448563f670476d20%22%2C%22getEducation%22%5D%2C%5B%224082ee49ac852b38f407fac86f4dceb792a8315b53%22%2C%22addEducation%22%5D%2C%5B%2240ed99ad777001b7b7e80a9f4bcf041f7961dfe03f%22%2C%22deleteEducation%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cexperience.ts%22%2C%5B%5B%22001254bdc872bdd128f1e2633afed87ea1560390a8%22%2C%22getExperience%22%5D%2C%5B%22407c64949ff1443ba307a10c69e8a66d6d1cac5dec%22%2C%22deleteExperience%22%5D%2C%5B%2240b1f81cefc0d5523a51464682cc0e876949cda6c3%22%2C%22addExperience%22%5D%5D%5D%5D&__client_imported__=true!",
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cresume.ts%22%2C%5B%5B%2200aebddfbf92094183177fcf394c56b2855753e5a0%22%2C%22getResumeData%22%5D%2C%5B%2240750bf3a96a13de3521a44feb46d57a627bfeb598%22%2C%22saveResumeSnapshot%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Ceducation.ts%22%2C%5B%5B%220004897d7c3a1751208bf680222501c855f12d6df5%22%2C%22getEducation%22%5D%2C%5B%2240d628fe09d1029b29f89e7d3801c195ffd1aadcdd%22%2C%22addEducation%22%5D%2C%5B%2240f3f6780c26345c402166212fe157a73c2419a218%22%2C%22deleteEducation%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cexperience.ts%22%2C%5B%5B%22004ce09405a80eb9af46d82fa6a4be94d06bcdf70e%22%2C%22getExperience%22%5D%2C%5B%22409de34250a7ec3b7d804b533b381752fa7846016a%22%2C%22deleteExperience%22%5D%2C%5B%2240b77727eb3b94441ebc27d3ab114b89f89cb29641%22%2C%22addExperience%22%5D%5D%5D%5D&__client_imported__=true!",
           "async": false
         }
       },
       "layer": {
         "app/(student)/dashboard/resume/page": "action-browser"
-      }
-    },
-    "0061bb1b61009653a139d0642dd8b472981ec979e6": {
-      "workers": {
-        "app/(student)/dashboard/profile/page": {
-          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cprofile.ts%22%2C%5B%5B%220061bb1b61009653a139d0642dd8b472981ec979e6%22%2C%22getProfile%22%5D%2C%5B%22407397f0f9abe7abb16bf5ab34601022540453f705%22%2C%22uploadAvatar%22%5D%2C%5B%2240b1ee9a61c0215ccfd4c6b81d2428c35d31f3719e%22%2C%22updateProfile%22%5D%5D%5D%5D&__client_imported__=true!",
-          "async": false
-        }
-      },
-      "layer": {
-        "app/(student)/dashboard/profile/page": "action-browser"
-      }
-    },
-    "407397f0f9abe7abb16bf5ab34601022540453f705": {
-      "workers": {
-        "app/(student)/dashboard/profile/page": {
-          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cprofile.ts%22%2C%5B%5B%220061bb1b61009653a139d0642dd8b472981ec979e6%22%2C%22getProfile%22%5D%2C%5B%22407397f0f9abe7abb16bf5ab34601022540453f705%22%2C%22uploadAvatar%22%5D%2C%5B%2240b1ee9a61c0215ccfd4c6b81d2428c35d31f3719e%22%2C%22updateProfile%22%5D%5D%5D%5D&__client_imported__=true!",
-          "async": false
-        }
-      },
-      "layer": {
-        "app/(student)/dashboard/profile/page": "action-browser"
-      }
-    },
-    "40b1ee9a61c0215ccfd4c6b81d2428c35d31f3719e": {
-      "workers": {
-        "app/(student)/dashboard/profile/page": {
-          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cprofile.ts%22%2C%5B%5B%220061bb1b61009653a139d0642dd8b472981ec979e6%22%2C%22getProfile%22%5D%2C%5B%22407397f0f9abe7abb16bf5ab34601022540453f705%22%2C%22uploadAvatar%22%5D%2C%5B%2240b1ee9a61c0215ccfd4c6b81d2428c35d31f3719e%22%2C%22updateProfile%22%5D%5D%5D%5D&__client_imported__=true!",
-          "async": false
-        }
-      },
-      "layer": {
-        "app/(student)/dashboard/profile/page": "action-browser"
-      }
-    },
-    "009b907b64b51bdb65f273ddf9e55f8588a569d2dd": {
-      "workers": {
-        "app/(student)/dashboard/achievements/page": {
-          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cachievements.ts%22%2C%5B%5B%22009b907b64b51bdb65f273ddf9e55f8588a569d2dd%22%2C%22getAchievements%22%5D%2C%5B%2240200944b89d67937be2400edbb3fe118f8458bf4c%22%2C%22deleteAchievement%22%5D%2C%5B%2240e9d0a50e3e23ccea02901e217a4fe9b4605c061a%22%2C%22addAchievement%22%5D%5D%5D%5D&__client_imported__=true!",
-          "async": false
-        }
-      },
-      "layer": {
-        "app/(student)/dashboard/achievements/page": "action-browser"
-      }
-    },
-    "40200944b89d67937be2400edbb3fe118f8458bf4c": {
-      "workers": {
-        "app/(student)/dashboard/achievements/page": {
-          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cachievements.ts%22%2C%5B%5B%22009b907b64b51bdb65f273ddf9e55f8588a569d2dd%22%2C%22getAchievements%22%5D%2C%5B%2240200944b89d67937be2400edbb3fe118f8458bf4c%22%2C%22deleteAchievement%22%5D%2C%5B%2240e9d0a50e3e23ccea02901e217a4fe9b4605c061a%22%2C%22addAchievement%22%5D%5D%5D%5D&__client_imported__=true!",
-          "async": false
-        }
-      },
-      "layer": {
-        "app/(student)/dashboard/achievements/page": "action-browser"
-      }
-    },
-    "40e9d0a50e3e23ccea02901e217a4fe9b4605c061a": {
-      "workers": {
-        "app/(student)/dashboard/achievements/page": {
-          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CANUMITHA%5C%5COneDrive%5C%5CDesktop%5C%5Cskill_platform%5C%5Clib%5C%5Cactions%5C%5Cachievements.ts%22%2C%5B%5B%22009b907b64b51bdb65f273ddf9e55f8588a569d2dd%22%2C%22getAchievements%22%5D%2C%5B%2240200944b89d67937be2400edbb3fe118f8458bf4c%22%2C%22deleteAchievement%22%5D%2C%5B%2240e9d0a50e3e23ccea02901e217a4fe9b4605c061a%22%2C%22addAchievement%22%5D%5D%5D%5D&__client_imported__=true!",
-          "async": false
-        }
-      },
-      "layer": {
-        "app/(student)/dashboard/achievements/page": "action-browser"
       }
     }
   },
   "edge": {},
-  "encryptionKey": "lrRuTqTW6IvazVUz0ZSiMx2wbB8i3eF7vXJ377c4Wuw="
+  "encryptionKey": "W7OOvhbVFZBZmOycdQIbDbHoo0mIq45YAntZwj0vtjA="
 }

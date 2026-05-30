@@ -1,7 +1,8 @@
 {
-  "/(student)/dashboard/resume/page": "app/(student)/dashboard/resume/page.js",
-  "/(admin)/admin/page": "app/(admin)/admin/page.js",
-  "/(student)/dashboard/page": "app/(student)/dashboard/page.js",
+  "/(admin)/admin/students/page": "app/(admin)/admin/students/page.js",
   "/(admin)/admin/approvals/page": "app/(admin)/admin/approvals/page.js",
-  "/(admin)/admin/students/page": "app/(admin)/admin/students/page.js"
+  "/(admin)/admin/leaderboard/page": "app/(admin)/admin/leaderboard/page.js",
+  "/(admin)/admin/page": "app/(admin)/admin/page.js",
+  "/(admin)/admin/recruit/page": "app/(admin)/admin/recruit/page.js",
+  "/(admin)/admin/analytics/page": "app/(admin)/admin/analytics/page.js"
 }

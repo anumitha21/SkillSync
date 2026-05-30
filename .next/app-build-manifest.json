@@ -6,6 +6,11 @@
       "static/css/app/layout.css",
       "static/chunks/app/layout.js"
     ],
+    "/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/page.js"
+    ],
     "/(student)/dashboard/layout": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
@@ -15,6 +20,36 @@
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
       "static/chunks/app/(student)/dashboard/page.js"
+    ],
+    "/(student)/dashboard/profile/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/(student)/dashboard/profile/page.js"
+    ],
+    "/(student)/dashboard/skills/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/(student)/dashboard/skills/page.js"
+    ],
+    "/(student)/dashboard/projects/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/(student)/dashboard/projects/page.js"
+    ],
+    "/(student)/dashboard/certificates/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/(student)/dashboard/certificates/page.js"
+    ],
+    "/(student)/dashboard/achievements/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/(student)/dashboard/achievements/page.js"
+    ],
+    "/(student)/dashboard/resume/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/(student)/dashboard/resume/page.js"
     ],
     "/(admin)/admin/layout": [
       "static/chunks/webpack.js",
@@ -36,40 +71,20 @@
       "static/chunks/main-app.js",
       "static/chunks/app/(admin)/admin/approvals/page.js"
     ],
+    "/(admin)/admin/leaderboard/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/(admin)/admin/leaderboard/page.js"
+    ],
+    "/(admin)/admin/recruit/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/(admin)/admin/recruit/page.js"
+    ],
     "/(admin)/admin/analytics/page": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
       "static/chunks/app/(admin)/admin/analytics/page.js"
-    ],
-    "/(student)/dashboard/projects/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/(student)/dashboard/projects/page.js"
-    ],
-    "/(student)/dashboard/resume/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/(student)/dashboard/resume/page.js"
-    ],
-    "/(student)/dashboard/profile/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/(student)/dashboard/profile/page.js"
-    ],
-    "/(student)/dashboard/skills/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/(student)/dashboard/skills/page.js"
-    ],
-    "/(student)/dashboard/certificates/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/(student)/dashboard/certificates/page.js"
-    ],
-    "/(student)/dashboard/achievements/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/(student)/dashboard/achievements/page.js"
     ]
   }
 }
